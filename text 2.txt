@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RestoreRent, LLC | Real Estate Investment</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RestoreRent, LLC invests in residential real estate through acquisition, rehabilitation, leasing, and resale.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container header-flex">
+        <img src="logo.png" class="logo" alt="RestoreRent Logo">
+        <nav>
+            <a href="#about">About</a>
+            <a href="#strategy">Strategy</a>
+            <a href="#invest">Invest</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Restoring Homes. Creating Returns.</h1>
+        <p>
+            RestoreRent, LLC acquires distressed residential properties, rehabilitates them, 
+            and generates revenue through leasing and strategic resale.
+        </p>
+        <a href="#invest" class="cta">Request Investment Information</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2>About RestoreRent, LLC</h2>
+        <p>
+            RestoreRent, LLC is a Wyoming-incorporated real estate investment company 
+            headquartered in Wichita, Kansas. The company focuses on acquiring undervalued 
+            residential properties and restoring them to productive housing assets.
+        </p>
+
+        <div class="info-box">
+            <p><strong>Corporate Structure:</strong> Wyoming Limited Liability Company</p>
+            <p><strong>Operating Office:</strong> 1343 S Water St, Suite B, Wichita, KS 67213</p>
+        </div>
+    </div>
+</section>
+
+<section id="strategy" class="section gray">
+    <div class="container">
+        <h2>Investment Strategy</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>1. Acquisition</h3>
+                <p>Targeting distressed and undervalued residential properties with strong upside potential.</p>
+            </div>
+
+            <div class="card">
+                <h3>2. Rehabilitation</h3>
+                <p>Renovating properties to improve safety, livability, and market value.</p>
+            </div>
+
+            <div class="card">
+                <h3>3. Leasing</h3>
+                <p>Generating recurring rental income through professional property management.</p>
+            </div>
+
+            <div class="card">
+                <h3>4. Exit or Hold</h3>
+                <p>Properties are either held for cashflow or sold to realize capital appreciation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="invest" class="section">
+    <div class="container">
+        <h2>Investment Opportunities</h2>
+        <p>
+            RestoreRent partners with private investors to fund residential real estate acquisitions 
+            and renovations. Investment structures may include equity participation, joint ventures, 
+            or secured debt instruments depending on project scope.
+        </p>
+
+        <div class="invest-box">
+            <ul>
+                <li>Residential fix-and-rent projects</li>
+                <li>Buy, renovate, and sell opportunities</li>
+                <li>Portfolio-scale acquisitions</li>
+            </ul>
+        </div>
+
+        <a href="#contact" class="cta">Speak With Our Team</a>
+    </div>
+</section>
+
+<section id="contact" class="section gray">
+    <div class="container">
+        <h2>Contact</h2>
+
+        <form action="mailto:info@restorerent.com" method="post" enctype="text/plain">
+            <input type="text" name="Name" placeholder="Full Name" required>
+            <input type="email" name="Email" placeholder="Email Address" required>
+            <textarea name="Message" placeholder="Tell us about your investment interests..." required></textarea>
+            <button type="submit">Submit Inquiry</button>
+        </form>
+
+        <div class="address">
+            <p><strong>RestoreRent, LLC</strong></p>
+            <p>1343 S Water St, Suite B</p>
+            <p>Wichita, Kansas 67213</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 RestoreRent, LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
